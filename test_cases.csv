@@ -1,0 +1,26 @@
+category,value,from_unit,to_unit,expected,note
+length,1,km,m,1000.0,
+length,2.5,m,cm,250.0,
+length,100,cm,inch,39.3701,
+length,12,inch,cm,30.48,
+length,5000,m,km,5.0,
+length,0,km,inch,0.0,
+weight,1,kg,g,1000.0,
+weight,1,lb,kg,0.4536,
+weight,70,kg,lb,154.3236,
+weight,250,g,lb,0.5512,
+weight,2.2,lb,g,997.9032,
+temperature,0,C,F,32.0,freezing point of water
+temperature,100,C,F,212.0,boiling point of water
+temperature,-40,C,F,-40.0,the one value where C equals F
+temperature,98.6,F,C,37.0,
+temperature,0,K,C,-273.15,absolute zero: the lowest allowed value
+temperature,25,C,K,298.15,
+temperature,-459.67,F,K,0.0,absolute zero in F
+bad input,abc,km,m,ERROR,not a number: show a message and ask again
+bad input,,kg,g,ERROR,empty input: show a message and ask again
+bad input,"12,5",m,cm,ERROR,"comma instead of a dot: float() refuses it, so show a message"
+bad input,5,mile,km,ERROR,unknown unit: show a message
+bad input,-300,C,F,ERROR,below absolute zero (-273.15 C): refuse
+bad input,-1,K,C,ERROR,below 0 K: refuse
+bad input,-500,F,C,ERROR,below absolute zero (-459.67 F): refuse
